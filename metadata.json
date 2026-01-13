@@ -1,0 +1,7 @@
+{
+  "name": "Elegant POS System",
+  "description": "A sophisticated Point of Sale interface with a soft sage-green palette, based on modern retail aesthetics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
